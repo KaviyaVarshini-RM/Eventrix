@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+config.properties
+
+# IDE and operating system files
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
